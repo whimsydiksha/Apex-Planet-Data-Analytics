@@ -1,6 +1,8 @@
 # ApexPlanet Data Analytics Internship
 ## Project Overview
-This project was completed as part of my Data Analytics Internship at ApexPlanet Software Pvt. Ltd.## Dataset Description
+This project was completed as part of my Data Analytics Internship at ApexPlanet Software Pvt. Ltd.
+
+## Dataset Description
 
 
 The dataset contains sales transaction information, including:
