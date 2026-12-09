@@ -1,5 +1,4 @@
-# ApexPlanet Data Analytics Internship – Task 1
-
+# ApexPlanet Data Analytics Internship
 ## Project Overview
 This project was completed as part of my Data Analytics Internship at ApexPlanet Software Pvt. Ltd.## Dataset Description
 
